@@ -45,7 +45,7 @@ If you like my work or just want to support my learning journey, connect with me
 ## Get in Touch
 - **GitHub:** [esraa37tamer](https://github.com/esraa37tamer)  
 - **LinkedIn:** [Esraa Tamer](https://www.linkedin.com/in/esraatamernagah/)  
-- **Email:** esraatamernagah@gmail.com  
+- **Email:** esraa37tamer@gmail.com 
 
 ---
 
