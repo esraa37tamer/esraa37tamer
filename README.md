@@ -5,7 +5,6 @@ Hi! I’m **Esraa Tamer**, an aspiring developer passionate about technology and
 Currently exploring **Odoo, Web Apps (Laravel), Python, and AI**.  
 Still at the start of my journey, but I dive into every challenge with curiosity and confidence.  
 
-[![GitHub Followers](https://img.shields.io/github/followers/esraa37tamer.svg)](https://github.com/esraa37tamer?tab=followers)  
 [![Profile Views](https://komarev.com/ghpvc/?username=esraa37tamer)](https://github.com/esraa37tamer)  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-online-green.svg)](https://www.linkedin.com/in/esraatamernagah/)  
 
