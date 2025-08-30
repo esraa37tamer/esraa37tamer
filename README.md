@@ -17,7 +17,7 @@ If you like my work or just want to support my learning journey, connect with me
 
 <a href="https://buymeacoffee.com/esraa37tamr?new=1" target="_blank">
   <img 
-    src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHk2eWtsMTlzZ2gwZGtqamZoaDh2bDZzbnN3cjlmZDA0aHR1M2ZwcCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/513lZvPf6khjIQFibF/giphy.gif" 
+    src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExejNnc2R3bDNmcmhsem0xc3l4YzQ1b3V0cG4yYnNiN2VmNmJkdnk4YiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/kmIZ4lx2ZHpr5jY0W4/giphy.gif" 
     alt="Buy Me A Coffee" 
     style="height: 60px; width: 217px;">
 </a>
