@@ -21,7 +21,8 @@ If you like my work or just want to support my learning journey, connect with me
     style="height: 60px; width: 217px;">
 </a>
 
-
+⚠️ **Note:** My Buy Me a Coffee page isn’t working properly right now.  
+I’m fixing it, and it’ll be available soon. Thanks for your patience ☕  
 
 ---
 
