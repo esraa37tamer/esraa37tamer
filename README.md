@@ -13,9 +13,21 @@ Still at the start of my journey, but I dive into every challenge with curiosity
 
 ## Support Me  
 
-If you like my work or just want to support my learning journey, feel free to connect with me or buy me a coffee ☕  
+If you like my work or just want to support my learning journey, connect with me or buy me a coffee ☕  
 
-<a href="https://buymeacoffee.com/esraa37tamr?new=1" target="_blank"> <img src="https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png" alt="Buy Me A Coffee"> </a>
+<script
+    type="text/javascript"
+    src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js"
+    data-name="bmc-button"
+    data-slug="esraa37tamr"
+    data-color="#FF5F5F"
+    data-emoji=""
+    data-font="Cookie"
+    data-text="Buy me a coffee"
+    data-outline-color="#000000"
+    data-font-color="#ffffff"
+    data-coffee-color="#FFDD00">
+</script>
 
 ---
 
