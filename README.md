@@ -1,9 +1,11 @@
 Esraa Tamer
 ============
 
-Hi! I’m **Esraa Tamer**, an aspiring developer passionate about technology and problem-solving.  
-Currently exploring **Odoo, Web Apps (Laravel), Python, and AI**.  
-Still at the start of my journey, but I dive into every challenge with curiosity and confidence.  
+I'm a Communication and Computer Engineering student at Shorouk Academy, graduating in 2027.
+I'm exploring new technologies, working on practical projects, and continuously improving my programming skills.
+This profile is where I share my projects, learning journey, and the things I'm exploring along the way.
+I hope you find something useful or interesting here:)
+  
 
 [![Profile Views](https://komarev.com/ghpvc/?username=esraa37tamer)](https://github.com/esraa37tamer)  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-online-green.svg)](https://www.linkedin.com/in/esraatamernagah/)  
@@ -22,7 +24,7 @@ If you like my work or just want to support my learning journey, connect with me
 </a>
 
 ⚠️ **Note:** My Buy Me a Coffee page isn’t working properly right now.  
-I’m fixing it, and it’ll be available soon. Thanks for your patience. 
+I’m fixing it, and it’ll be available soon. Thanks for your Support. 
 
 ---
 
