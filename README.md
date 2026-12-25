@@ -1,6 +1,6 @@
 <!-- Animated Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050814,50:1e3a8a,100:7c3aed&height=210&section=header&text=Esraa%20Tamer&fontSize=52&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Flutter%20Mobile%20%7C%20Odoo%20%26%20Web%20%7C%20AI%20%26%20Embedded%20Systems&descAlignY=62&descSize=16" width="100%" alt="Esraa Tamer Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050814,50:1e3a8a,100:7c3aed&height=210&section=header&text=Esraa%20Tamer&fontSize=52&fontColor=f8fafc&animation=fadeIn&fontAlignY=38&desc=Flutter%20Mobile%20%7C%20Odoo%20and%20Web%20%7C%20AI%20and%20Embedded%20Systems&descAlignY=62&descSize=16" width="100%" alt="Esraa Tamer Header" />
 </div>
 
 <!-- Dynamic Typing Subtitle -->
@@ -94,8 +94,8 @@ I'm **Esraa Tamer Nagah**, a **Communication & Computer Engineering** student at
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=esraa37tamer&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0a1024&title_color=38bdf8&icon_color=a855f7&text_color=e2e8f0" alt="Esraa's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=esraa37tamer&layout=compact&theme=tokyonight&hide_border=true&bg_color=0a1024&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=esraa37tamer&amp;theme=tokyonight" alt="Esraa's GitHub Stats" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=esraa37tamer&amp;theme=tokyonight" alt="Top Languages" />
 </div>
 
 <div align="center">
@@ -105,7 +105,7 @@ I'm **Esraa Tamer Nagah**, a **Communication & Computer Engineering** student at
 
 <div align="center">
   <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=esraa37tamer&theme=tokyo-night&hide_border=true&bg_color=0a1024&color=38bdf8&line=a855f7&point=f8fafc&area=true" width="96%" alt="Contribution Activity Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=esraa37tamer&amp;theme=tokyonight" width="96%" alt="Contribution Activity Graph" />
 </div>
 
 ---
